@@ -1,0 +1,1 @@
+This extension makes it simple to publish a Microsoft SQL Server database using a DACPAC generated using SQL Server Data Tools (SSDT) and a DAC Publish Profile
