@@ -21,7 +21,7 @@ We ensure the build server has no remnants of the previous build by dropping the
 We then update the connection string inside the cube so that it points to the previously deployed SQL Server database using the **Update SSAS tabular cube data source** task.
 Next, we process the cube so that it contains data using the **Process SSAS Tabular cube model** task.  The cube would now be ready for you to run a suite of automated tests.
 
-![image](https://github.com/DrJohnT/AzureDevOpsExtensionsForSqlServer/extensions/DeployTabularModel/images/ExamplePipeline-BuildDeployDatabaseAndCube.png "Example Pipeline Tabular Cube Inputs")
+![image](/DrJohnT/AzureDevOpsExtensionsForSqlServer/blob/master/extensions/DeployTabularModel/images//ExamplePipeline-BuildDeployDatabaseAndCube.png "Example Pipeline Tabular Cube Inputs")
 
 ## Deploy SSAS Tabular Cube Model
 
@@ -39,39 +39,39 @@ Microsoft.AnalysisServices.Deployment.exe is known as the [Analysis Services Dep
 
 The basic inputs for the **Deploy SSAS Tabular Cube Model** task are simply the path to the _.asdatabase_ file, the target SSAS server and target cube database name.  Note that the tabular cube is always deployed without processing, as the data source connection settings are likely to be incorrect.  The **Process SSAS Tabular cube model** task can be used to load data into the cube.
 
-![image](https://github.com/DrJohnT/AzureDevOpsExtensionsForSqlServer/extensions/DeployTabularModel/images/Inputs-DeployTabularCubeInputs.png "Deploy SSAS Tabular Cube Model Inputs")
+![image](/DrJohnT/AzureDevOpsExtensionsForSqlServer/blob/master/extensions/DeployTabularModel/images//Inputs-DeployTabularCubeInputs.png "Deploy SSAS Tabular Cube Model Inputs")
 
 The task also offers the following deployment options for fine control over your deployment.
 
-![image](https://github.com/DrJohnT/AzureDevOpsExtensionsForSqlServer/extensions/DeployTabularModel/images/Inputs-DeployTabularCubeDeploymentOptions.png "Deploy SSAS Tabular Cube Model Deployment Options")
+![image](/DrJohnT/AzureDevOpsExtensionsForSqlServer/blob/master/extensions/DeployTabularModel/images//Inputs-DeployTabularCubeDeploymentOptions.png "Deploy SSAS Tabular Cube Model Deployment Options")
 
 ## Update SSAS tabular cube data source
 
 The **Update SSAS tabular cube data source** task allows you to change the connection string to the underlying data source. The task reads the existing connection string and replaces the server name and database name to those supplied in the task.  Note that this task works on the deployed tabular cube, so must be done post-deployment.
 
-![image](https://github.com/DrJohnT/AzureDevOpsExtensionsForSqlServer/extensions/DeployTabularModel/images/Inputs-UpdateSsasTabularCubeDataSource.png "Update SSAS Tabular Cube data source inputs")
+![image](/DrJohnT/AzureDevOpsExtensionsForSqlServer/blob/master/extensions/DeployTabularModel/images//Inputs-UpdateSsasTabularCubeDataSource.png "Update SSAS Tabular Cube data source inputs")
 
 ## Process SSAS Tabular cube model
 
 The **Process SSAS Tabular cube model** task allows you to process the newly deployed tabular cube model so that it contains data.  Once the cube contains data, you can run a suite of automated tests against your cube to check it contains the right values.
 
-![image](https://github.com/DrJohnT/AzureDevOpsExtensionsForSqlServer/extensions/DeployTabularModel/images/Inputs-ProcessSsasTabularCube.png "Process SSAS Tabular Cube Inputs")
+![image](/DrJohnT/AzureDevOpsExtensionsForSqlServer/blob/master/extensions/DeployTabularModel/images//Inputs-ProcessSsasTabularCube.png "Process SSAS Tabular Cube Inputs")
 
 ## Drop SSAS tabular cube model
 
 The **Drop SSAS tabular cube model** task is usually used at the beginning of your build pipeline to ensure the target server has no remnants of previous builds.
 
-![image](https://github.com/DrJohnT/AzureDevOpsExtensionsForSqlServer/extensions/DeployTabularModel/images/Inputs-DropCubeTask.png "Drop SSAS Tabular Cube Inputs")
+![image](/DrJohnT/AzureDevOpsExtensionsForSqlServer/blob/master/extensions/DeployTabularModel/images//Inputs-DropCubeTask.png "Drop SSAS Tabular Cube Inputs")
 
 ## MsBuild Task
 
 MsBuild is used to build the Visual Studio solution that contains a SQL Server database project and the SSAS tabular cube project.  This produces a DACPAC for the SQL database and an _.asdatabase_ file for the tabular cube model.
 
-![image](https://github.com/DrJohnT/AzureDevOpsExtensionsForSqlServer/extensions/DeployTabularModel/images/Inputs-MsBuildTask.png "MsBuild task inputs")
+![image](/DrJohnT/AzureDevOpsExtensionsForSqlServer/blob/master/extensions/DeployTabularModel/images//Inputs-MsBuildTask.png "MsBuild task inputs")
 
 ## Publish DACPAC using a DAC Publish Profile Task
 
 We deploy the SQL Database using our sister component [Publish DACPAC using a DAC Publish Profile](https://marketplace.visualstudio.com/items?itemName=DrJohnExtensions.PublishDacPac) with the following settings:
 
-![image](https://github.com/DrJohnT/AzureDevOpsExtensionsForSqlServer/extensions/DeployTabularModel/images/Inputs-PublishDacPacTask.png "Publish DACPAC task inputs")
+![image](/DrJohnT/AzureDevOpsExtensionsForSqlServer/blob/master/extensions/DeployTabularModel/images//Inputs-PublishDacPacTask.png "Publish DACPAC task inputs")
 
