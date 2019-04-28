@@ -1,4 +1,4 @@
-** Deployment tools for SSAS Tabular Cube Models ** is a Azure DevOps extension that adds four tasks to Azure DevOps which are ideal for integrating tabular cube models into your CI pipeline.  With these tasks you can deploy, update, process and drop tabular cube models on an on-premise Microsoft SQL Server Analysis Services (SSAS) server.
+[Deployment tools for SSAS Tabular Cube Models](https://marketplace.visualstudio.com/items?itemName=DrJohnExtensions.DeployTabularModel) is a Azure DevOps extension that adds four tasks to Azure DevOps which are ideal for integrating tabular cube models into your CI pipeline.  With these tasks you can deploy, update, process and drop tabular cube models on an on-premise Microsoft SQL Server Analysis Services (SSAS) server.
 
 | Task     | Description                                                             |
 |---------------|--------------------------------------------------------------------------|
