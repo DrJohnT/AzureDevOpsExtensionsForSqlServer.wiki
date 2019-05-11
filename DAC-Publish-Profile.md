@@ -14,3 +14,4 @@ When upgrading production databases, you really need to take advantage of the fi
 
 # Step-by-step guide to creating your first **DAC Publish Profile**
 
+![Save DAC Publish Profile](extensions/PublishDacPac/images/VisualStudio02PublishDialogSaveProfile.png "Save DAC Publish Profile")

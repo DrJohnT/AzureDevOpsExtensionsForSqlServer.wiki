@@ -9,12 +9,9 @@
 * [[Import SSIS Projects]]
 * [[Import SSRS Projects]]
 
-**Azure Pipeline**
-
-[[Azure Pipeline]]
-
 **Build**
 
+* [[Basic Build Pipeline]]
 * [[Build Databases]]
 * [[Build Tabular Cubes]]
 * [[Build Multidimensional Cubes]]
@@ -23,13 +20,30 @@
 
 **Deployment**
 
+* [[In-House Build Server]]
+* [[Build/Deploy Pipeline]]
 * [[Deploy Databases]]
     * [[DAC Publish Profile]]
 * [[Deploy Tabular Cubes]]
 * [[Deploy SSIS Projects]]
 * [[Deploy SSRS Projects]]
 
-**Test**
+**Unit Tests**
 
-[[Import Test Data]]
-[[SSDT Unit Tests]]
+* [[SSDT Unit Tests]]
+* [[tSQLt Unit Tests]]
+
+**Integration Tests**
+
+* [[Import Test Data]]
+* [[Run ETL Tasks]]
+* [[NBi Integration Tests]]
+* [[SpecFlow Integration Tests]]
+
+**Packaging Artifacts**
+
+* [[Creating Nuget Packages]]
+
+**Deployment Tools**
+
+* [[Publish to Octopus Deploy]]
