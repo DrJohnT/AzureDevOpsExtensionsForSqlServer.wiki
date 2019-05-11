@@ -5,6 +5,7 @@ The first steps you need to take are:
 1. Set up your [[Development Desktop]]
 2. Put your databases, cubes and SSIS packages under source code control by importing them into SQL Server Data Tools (SSDT)
     * [[Import Databases]]
+        * [[Fixing Database Import Issues]]
     * [[Import SSAS Projects]]
     * [[Import SSIS Projects]]
     * [[Import SSRS Projects]]
