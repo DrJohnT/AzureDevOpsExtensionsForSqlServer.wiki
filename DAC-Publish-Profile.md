@@ -56,7 +56,7 @@ To create a **DAC Publish Profile** you simply **Publish** from within Visual St
 
 ![Visual Studio Publish](/DrJohnT/AzureDevOpsExtensionsForSqlServer/blob/master/extensions/PublishDacPac/images/VisualStudio-Publish.png "Visual Studio Publish")
 
-This will display the following dialog where you can change the database deployment settings.  First edit the server connection string by clicking Edit (circled and marked 1. below).  Your database will doubtless need to have one or more SQLCMD variables set for deployment purposes.  Either type in the desired values for the CI server, or simply click Load Values (circled and marked 2. below).  Note that both Publish-DacPac PowerShell module and Publish-DacPac Azure Pipeline extension allow you to override these SQLCMD variables.
+This will display the following dialog where you can change the database deployment settings.  First edit the server connection string by clicking Edit (circled and marked 1. below).  Your database will doubtless need to have one or more SQLCMD variables set for deployment purposes.  Either type in the desired values for the CI server, or simply click Load Values (circled and marked 2. below).  Note that both [PublishDacPac PowerShell module](https://www.powershellgallery.com/packages/PublishDacPac) and the [Publish DACPAC using a DAC Publish Profile Azure Pipeline extension](https://marketplace.visualstudio.com/items?itemName=DrJohnExtensions.PublishDacPac) allow you to override these SQLCMD variables.
 
 ![Visual Studio Edit DB Connection](/DrJohnT/AzureDevOpsExtensionsForSqlServer/blob/master/extensions/PublishDacPac/images/VisualStudio-Publish02.png "Visual Studio Edit DB Connection")
 
@@ -72,8 +72,33 @@ In Visual Studio Solution Explorer, highlight the newly created XML file and ren
 
 ![Rename DAC Publish Profile](/DrJohnT/AzureDevOpsExtensionsForSqlServer/blob/master/extensions/PublishDacPac/images/VisualStudio-Publish07-Renamed.png "Rename DAC Publish Profile")
 
-Clicking the **Save Profile** button in the **Publish** screen saves your **DAC Publish Profile** into your Visual Studio project for later re-use.
+## Create an upgrade **DAC Publish Profile**
 
+To create a second **DAC Publish Profile**, you have three options:
+1. Go through the process outlined above
+2. Double click an existing **DAC Publish Profile** and clich the **Save Profile as** button.
+3. In Visual Studio Solution Explorer, copy and paste an existing **DAC Publish Profile**
+In all cases, rename the new file YourDatabase.Upgrade.publish.xml or something similar.
 
+You can either use the Advanced options dialog to select all the options described above, or simply open the **DAC Publish Profile** as an XML file and paste the options from below.  To view the **DAC Publish Profile** in XML format, right click the file and select **Open**.
 
-![Save DAC Publish Profile](/DrJohnT/AzureDevOpsExtensionsForSqlServer/blob/master/extensions/PublishDacPac/images/VisualStudio02PublishDialogSaveProfile.png "Save DAC Publish Profile")
+![Open DAC Publish Profile in XML format](/DrJohnT/AzureDevOpsExtensionsForSqlServer/blob/master/extensions/PublishDacPac/images/VisualStudio-Publish010-OpenDACPP.png "Open DAC Publish Profile in XML format")
+
+Here are the options described above so you can copy and paste them into your **DAC Publish Profile**.
+
+```xml
+    <CreateNewDatabase>False</CreateNewDatabase>
+    <IncludeCompositeObjects>True</IncludeCompositeObjects>
+    <GenerateSmartDefaults>True</GenerateSmartDefaults>
+    <BlockOnPossibleDataLoss>False</BlockOnPossibleDataLoss>
+    <DropObjectsNotInSource>True</DropObjectsNotInSource>
+    <DropExtendedPropertiesNotInSource>False</DropExtendedPropertiesNotInSource>
+    <DoNotDropExtendedProperties>True</DoNotDropExtendedProperties>
+    <DoNotDropLogins>True</DoNotDropLogins>
+    <DoNotDropUsers>True</DoNotDropUsers>
+    <DoNotDropRoleMembership>True</DoNotDropRoleMembership>
+    <DoNotDropApplicationRoles>True</DoNotDropApplicationRoles>
+    <DoNotDropDatabaseRoles>True</DoNotDropDatabaseRoles>
+    <DoNotDropPermissions>True</DoNotDropPermissions>
+    <ScriptFileSize>True</ScriptFileSize>
+```
