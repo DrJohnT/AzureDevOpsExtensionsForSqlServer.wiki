@@ -78,9 +78,10 @@ To create a second **DAC Publish Profile**, you have three options:
 1. Go through the process outlined above
 2. Double click an existing **DAC Publish Profile** and clich the **Save Profile as** button.
 3. In Visual Studio Solution Explorer, copy and paste an existing **DAC Publish Profile**
+
 In all cases, rename the new file YourDatabase.Upgrade.publish.xml or something similar.
 
-You can either use the Advanced options dialog to select all the options described above, or simply open the **DAC Publish Profile** as an XML file and paste the options from below.  To view the **DAC Publish Profile** in XML format, right click the file and select **Open**.
+You can either use the **Advanced** options dialog to select all the options described above, or simply open the **DAC Publish Profile** as an XML file and paste the options from below.  To view the **DAC Publish Profile** in XML format, right click the file and select **Open**.
 
 ![Open DAC Publish Profile in XML format](/DrJohnT/AzureDevOpsExtensionsForSqlServer/blob/master/extensions/PublishDacPac/images/VisualStudio-Publish010-OpenDACPP.png "Open DAC Publish Profile in XML format")
 

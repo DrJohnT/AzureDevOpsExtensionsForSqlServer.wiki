@@ -1,6 +1,6 @@
 * [[Getting Started]]
 * [[Development Desktop]]
-* [[In-House Build Server]]
+* [[Build Server Setup]]
 
 **Import into SSDT**
 
@@ -12,6 +12,7 @@
 **Build**
 
 * [[Basic Build Pipeline]]
+* [[Basic Overview]]
 * [[Build Databases]]
 * [[Build Tabular Cubes]]
 * [[Build Multidimensional Cubes]]
@@ -20,7 +21,7 @@
 
 **Deployment**
 
-* [[In-House Build Server]]
+* [[Build Server Setup]]
 * [[Build/Deploy Pipeline]]
 * [[Deploy Databases]]
     * [[DAC Publish Profile]]

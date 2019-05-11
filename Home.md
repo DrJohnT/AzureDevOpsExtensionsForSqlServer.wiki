@@ -2,7 +2,7 @@ There are so many [Azure Pipelines Extensions](https://marketplace.visualstudio.
 
 * [[Getting Started]]
 * [[Development Desktop]]
-* [[In-House Build Server]]
+* [[Build Server Setup]]
 
 **Import into SSDT**
 
@@ -14,6 +14,7 @@ There are so many [Azure Pipelines Extensions](https://marketplace.visualstudio.
 **Build**
 
 * [[Basic Build Pipeline]]
+* [[Basic Overview]]
 * [[Build Databases]]
 * [[Build Tabular Cubes]]
 * [[Build Multidimensional Cubes]]
@@ -22,7 +23,7 @@ There are so many [Azure Pipelines Extensions](https://marketplace.visualstudio.
 
 **Deployment**
 
-* [[In-House Build Server]]
+* [[Build Server Setup]]
 * [[Build/Deploy Pipeline]]
 * [[Deploy Databases]]
     * [[DAC Publish Profile]]
