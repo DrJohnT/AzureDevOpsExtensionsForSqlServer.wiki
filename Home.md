@@ -7,6 +7,7 @@ There are so many [Azure Pipelines Extensions](https://marketplace.visualstudio.
 **Import into SSDT**
 
 * [[Import Databases]]
+    * [[Fixing Database Import Issues]]
 * [[Import SSAS Projects]]
 * [[Import SSIS Projects]]
 * [[Import SSRS Projects]]

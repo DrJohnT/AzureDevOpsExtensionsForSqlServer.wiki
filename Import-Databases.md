@@ -1,10 +1,10 @@
-Importing databases into SQL Server Data Tools (SSDT) is simplicity itself and only takes seconds.  However, sorting out the links to other databases and bad code thereafter can be difficult.
+Importing databases into SQL Server Data Tools (SSDT) is simplicity itself and only takes seconds.  However, sorting out the links to other databases and bad code that lies therein can be difficult, but worth it!  See [[Fixing Database Import Issues]] for our guide on solving these issues.
 
-First, create a new Visual Studio SQL Server Project as shown below:
+To import your database, first create a new Visual Studio SQL Server Project as shown below:
 
 ![Create new Visual Studio SQL Server Project](/DrJohnT/AzureDevOpsExtensionsForSqlServer/blob/master/extensions/PublishDacPac/images/ImportDatabase01NewProject.png "Create new Visual Studio SQL Server Project")
 
-Then select **Import Database**
+Then click-right on the project and select **Import Database**
 
 ![SQL Server Project - Import database](/DrJohnT/AzureDevOpsExtensionsForSqlServer/blob/master/extensions/PublishDacPac/images/ImportDatabase02ImportDatabase.png "SQL Server Project - Import database")
 
@@ -16,6 +16,6 @@ As you will see from the next dialog, the import is very, very comprehensive and
 
 ![SQL Server Project - Import DB](/DrJohnT/AzureDevOpsExtensionsForSqlServer/blob/master/extensions/PublishDacPac/images/ImportDatabase04Run.png "SQL Server Project - Import DB")
 
-Once completed, in the Visual Studio Solution Explorer you will see a folder for every schema found in the source database.  Below each folder will be an optional number of folders called _Tables, Views, Stored Procedures etc._
+Once completed, in the Visual Studio Solution Explorer, under the database project you will see a folder for every schema found in the source database.  Below each folder will be an optional number of folders called _Tables, Views, Stored Procedures etc._   The example database used in the screenshots is extremely symplistic, hence the lack of folders.
 
 ![SQL Server Project - Imported project](/DrJohnT/AzureDevOpsExtensionsForSqlServer/blob/master/extensions/PublishDacPac/images/ImportDatabase05Project.png "SQL Server Project - Imported project")

@@ -5,6 +5,7 @@
 **Import into SSDT**
 
 * [[Import Databases]]
+* [[Fixing Database Import Issues]]
 * [[Import SSAS Projects]]
 * [[Import SSIS Projects]]
 * [[Import SSRS Projects]]
