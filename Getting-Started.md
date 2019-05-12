@@ -20,7 +20,7 @@ When you have done all the above, you are ready to extend your Azure Pipeline by
 
 Extend your pipeline to deploy your artifacts taking the following steps:
 
-1. Set up an [[In-House Build Server]]
+1. Set up a build server following our guidelines here: [[Build Server Setup]]
 2. Deploy each of your components
     * [[Deploy Databases]]
     * [[Deploy Tabular Cubes]]
