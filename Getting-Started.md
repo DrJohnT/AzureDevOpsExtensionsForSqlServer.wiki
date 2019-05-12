@@ -16,7 +16,7 @@ The first steps you need to take are:
     * [[Build SSIS Projects]]
     * [[Build SSRS Projects]]
 
-When you have done all the above, you are ready to extend your Azure Pipeline by having the agent deploy the databases, cubes and SSIS packages to a build server, load test data and then run a set of automated tests against all the components.  To do this, you will need an in-house self-hosted build server running the [Azure Pipelines self-hosted agent](https://docs.microsoft.com/en-us/azure/devops/pipelines/agents/agents?view=azure-devops) for the reasons explained here: [[In-House Build Server]].
+When you have done all the above, you are ready to extend your Azure Pipeline by having the agent deploy the databases, cubes and SSIS packages to a build server, load test data and then run a set of automated tests against all the components.  To do this, you will need an in-house self-hosted build server running the [Azure Pipelines self-hosted agent](https://docs.microsoft.com/en-us/azure/devops/pipelines/agents/agents?view=azure-devops) for the reasons explained in our [[Build Server Setup]] guide.
 
 Extend your pipeline to deploy your artifacts taking the following steps:
 
