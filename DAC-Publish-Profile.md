@@ -13,7 +13,7 @@ In the CI scenario, you simply want to drop and re-create the database as you re
 * BlockOnPossibleDataLoss = False
     * Clearly irrelevant in the CI senario
 * ScriptFileSize = False
-    * If your SSDT project specifies the size of the file groups to be used on you production server, then your CI server may not have the same disk array settings or space available. Nor do you want to wait for SQL Server to create the extents on the file system. Using this option, you can ensure that the file size is not scripted.
+    * If your SSDT project specifies the size of the file groups to be used on you production server, then your CI server may not have the same disk array settings or space available. Nor do you want to wait for SQL Server to create the extents on the file system. Using this option, you can ensure that the file size is not scripted.  This is well explained in [Scott's blog post](http://scotta-businessintelligence.blogspot.co.uk/2013/12/database-deployments-with-ssdtdata-file.html)
 
 Here is an example DAC Publish Profile for the CI pipeline
 

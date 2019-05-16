@@ -18,4 +18,6 @@ As you will see from the next dialog, the import is very, very comprehensive and
 
 Once completed, in the Visual Studio Solution Explorer, under the database project you will see a folder for every schema found in the source database.  Below each folder will be an optional number of folders called _Tables, Views, Stored Procedures etc._   The example database used in the screenshots is extremely symplistic, hence the lack of folders.
 
+Once you have imported your database, click **Build Solution** on the **Build** menu.  Now your problems begin!  See our guide for resolving issues here: [[Fixing Database Import Issues]]
+
 ![SQL Server Project - Imported project](/DrJohnT/AzureDevOpsExtensionsForSqlServer/blob/master/extensions/PublishDacPac/images/ImportDatabase05Project.png "SQL Server Project - Imported project")
