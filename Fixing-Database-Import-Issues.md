@@ -28,7 +28,9 @@ There are four problems with this stored proc:
 
 ### Creating SQLCMD variables
 
-In SQL Server Database Projects you can utilize SQLCMD variables to provide dynamic substitution to be used for debugging or publishing. You enter the variable name and values and during build, the values will be substituted. If there are no local values, the default value will be used. By entering these variables in project properties, they will automatically be offered in publishing and are stored in publishing profiles. You can pull in the project values of the variables into publish via the Load Values button.
+SSDT Projects utilize SQLCMD variables to provide dynamic substitution when publishing a database.
+
+You enter the variable name and values and during build, the values will be substituted. If there are no local values, the default value will be used. By entering these variables in project properties, they will automatically be offered in publishing and are stored in publishing profiles. You can pull in the project values of the variables into publish via the Load Values button.
 
 ![Project Menu](/DrJohnT/AzureDevOpsExtensionsForSqlServer/blob/master/extensions/PublishDacPac/images/FixUp-ProjectPropertiesMenu.png "Project Menu")
 
